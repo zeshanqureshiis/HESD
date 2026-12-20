@@ -4,7 +4,7 @@
 
 Associated manuscript: *HESD: Design, Construction, and Validation of a Benchmark Dataset for Progressive Semantic Data Exfiltration Detection in Shadow AI Environments.*
 
-Manuscript authors: Zeeshan Qureshi, Muhammad Sardaraz, Muhammad Tahir and Hela Elmannai.
+Manuscript authors: Zeshan Qureshi, Muhammad Sardaraz, Muhammad Tahir and Hela Elmannai.
 
 HESD is a controlled synthetic benchmark for studying progressive semantic data exfiltration across ordered enterprise-style conversational interactions. This repository organizes the available dataset reconstruction, validation and evaluation code alongside measured results from classical, neural and large language model baselines. It does not distribute the dataset itself or claim to recover the original historical generator.
 
