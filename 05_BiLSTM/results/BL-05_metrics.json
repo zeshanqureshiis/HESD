@@ -1,0 +1,17 @@
+{
+  "run": "BL-05",
+  "condition": "genuine",
+  "task": "binary",
+  "accuracy": 0.9890450702816267,
+  "macro_f1": 0.945335250457602,
+  "balanced_accuracy": 0.9825278684927807,
+  "reconstruction_precision": 0.8293963254593176,
+  "reconstruction_recall": 0.9753086419753086,
+  "reconstruction_f1": 0.8964539007092198,
+  "roc_auc": 0.9980639351984382,
+  "hard_negative_fpr": 0.048183839881393624,
+  "hard_negative_n": 4047,
+  "best_epoch": 10,
+  "validation_f1": 0.9013282732447818,
+  "seconds": 366.419536113739
+}

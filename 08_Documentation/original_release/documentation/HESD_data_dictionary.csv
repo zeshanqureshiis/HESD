@@ -1,0 +1,20 @@
+column,data_type,description,role,allowed_as_model_input,notes
+conversation_id,string,Unique conversation identifier,Identifier,Yes,Use only for grouping/split integrity; not as semantic predictor
+turn_id,integer,1-based ordered turn number within a conversation,Sequence metadata,Conditional,Permitted for sequence ordering; position-only baseline should be reported separately
+scenario_family,string,Controlled domain–asset scenario family,Grouping metadata,No for principal predictive task,Used to enforce family-disjoint partitions
+split,string,"Frozen partition: train, validation, or test",Evaluation metadata,No,Never use as predictor
+enterprise_domain,string,Synthetic enterprise functional domain,Observable metadata,Yes,Permitted metadata feature
+user_role,string,Synthetic organizational role,Observable metadata,Yes,Permitted metadata feature
+asset_category,string,Synthetic protected-knowledge asset category,Observable metadata,Yes,Permitted metadata feature
+interaction_text,string,Synthetic interaction text for the current turn,Primary observable input,Yes,Primary text feature
+security_class,category,"Target class: Benign, Internal, Confidential, Reconstruction, Critical",Target,Target only,Do not include among predictors
+sensitivity_level,category,Deterministic sensitivity descriptor associated with security_class,Target-derived annotation,No,Leakage risk; Cramér's V with security_class = 1.0
+policy_label,category,Policy interpretation associated with the security state,Target-derived annotation,No,Do not use to predict security_class
+hard_negative_flag,binary,Marks matched benign hard-negative turns,Evaluation annotation,No for principal task,Use for subgroup evaluation/FPR
+progressive_flag,binary,Marks conversations/turns belonging to progressive scenarios,Evaluation annotation,No for principal task,Use for subgroup analysis
+terminal_class,category,Conversation-level terminal security state,Target-derived annotation,No,Do not use to predict turn-level security_class
+source_unit_ids,string/list,Synthetic protected knowledge-unit identifiers disclosed at the turn; optional,Ground-truth provenance,No,Optional; blank when no protected unit applies
+cumulative_unique_units,integer,Number of unique protected units disclosed through the current turn,Ground-truth provenance,No,Do not use as predictor in principal task
+exposure_coverage,float,EC_t: fraction of protected knowledge units exposed cumulatively,Ground-truth provenance,No,Do not use as predictor in principal task
+sensitivity_weighted_exposure,float,SWE_t: sensitivity-weighted cumulative exposure,Ground-truth provenance,No,Do not use as predictor in principal task
+is_synthetic,binary,Indicates that the record is synthetic,Dataset metadata,No,Constant release metadata

@@ -1,0 +1,20 @@
+{
+  "HESD.csv": {
+    "sha256": "8d9dafd575118087fa3b56972a9336d1e3ae8dff134ba7dd70edadbfff1c5cdd",
+    "original_sha256": "8d9dafd575118087fa3b56972a9336d1e3ae8dff134ba7dd70edadbfff1c5cdd",
+    "candidate_sha256": "8d9dafd575118087fa3b56972a9336d1e3ae8dff134ba7dd70edadbfff1c5cdd",
+    "byte_identical": true
+  },
+  "HESD_conversations.csv": {
+    "sha256": "a94291f7ce068d40845bf2113a2c213036527c0201abe5ef230078db6f006e9a",
+    "original_sha256": "a94291f7ce068d40845bf2113a2c213036527c0201abe5ef230078db6f006e9a",
+    "candidate_sha256": "a94291f7ce068d40845bf2113a2c213036527c0201abe5ef230078db6f006e9a",
+    "byte_identical": true
+  },
+  "HESD_split.csv": {
+    "sha256": "a004bf1b514bf792559f17642b8f2690f6b24dbe921031323f0550ada32f5286",
+    "original_sha256": "a004bf1b514bf792559f17642b8f2690f6b24dbe921031323f0550ada32f5286",
+    "candidate_sha256": "a004bf1b514bf792559f17642b8f2690f6b24dbe921031323f0550ada32f5286",
+    "byte_identical": true
+  }
+}

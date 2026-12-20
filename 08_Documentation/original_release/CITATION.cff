@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use HESD, please cite the dataset and the associated research paper."
+title: "HESD: Hybrid Enterprise Shadow AI Dataset"
+type: dataset
+authors:
+  - family-names: "Qureshi"
+    given-names: "Zeshan"
+year: 2026
+version: "Public release candidate"
+abstract: "A controlled synthetic benchmark for progressive semantic data exfiltration detection in Shadow AI environments."
+keywords:
+  - Shadow AI
+  - semantic data exfiltration
+  - benchmark dataset
+  - multi-turn conversations
+  - enterprise AI security
+repository-code: "TO_BE_ADDED_AFTER_PUBLICATION"
+doi: "TO_BE_ADDED_IF_ARCHIVED_WITH_DOI"
+preferred-citation:
+  type: article
+  title: "HESD: Design, Construction, and Validation of a Benchmark Dataset for Progressive Semantic Data Exfiltration Detection in Shadow AI Environments"
+  authors:
+    - family-names: "Qureshi"
+      given-names: "Zeshan"
+  year: 2026
+  notes: "Associated research manuscript. Journal, volume, pages, and DOI to be added after acceptance/publication."

@@ -1,0 +1,215 @@
+{
+  "verified_runs": [
+    {
+      "run": "BL-01",
+      "model": "BiLSTM",
+      "condition": "current",
+      "test_turns": 19991,
+      "accuracy": 0.9513781201540693,
+      "balanced_accuracy": 0.8,
+      "macro_f1": 0.7904330708661418,
+      "reconstruction_f1": 0.0,
+      "roc_auc": 0.8959433191889332
+    },
+    {
+      "run": "BL-02",
+      "model": "BiLSTM",
+      "condition": "genuine",
+      "test_turns": 19991,
+      "accuracy": 0.9893952278525336,
+      "balanced_accuracy": 0.9858074887420442,
+      "macro_f1": 0.9771135600224102,
+      "reconstruction_f1": 0.8965853658536586,
+      "roc_auc": 0.9977194670177126
+    },
+    {
+      "run": "BL-03",
+      "model": "BiLSTM",
+      "condition": "shuffled",
+      "test_turns": 19991,
+      "accuracy": 0.9728377769996498,
+      "balanced_accuracy": 0.9726714344418156,
+      "macro_f1": 0.9473258757084849,
+      "reconstruction_f1": 0.7652399481193255,
+      "roc_auc": 0.9873409566392023
+    },
+    {
+      "run": "BL-04",
+      "model": "BiLSTM",
+      "condition": "current",
+      "test_turns": 19991,
+      "accuracy": 0.9513781201540693,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.4875416559856447,
+      "reconstruction_f1": 0.0,
+      "roc_auc": 0.8950529922752145
+    },
+    {
+      "run": "BL-05",
+      "model": "BiLSTM",
+      "condition": "genuine",
+      "test_turns": 19991,
+      "accuracy": 0.9890450702816267,
+      "balanced_accuracy": 0.9825278684927807,
+      "macro_f1": 0.945335250457602,
+      "reconstruction_f1": 0.8964539007092198,
+      "roc_auc": 0.9980639351984382
+    },
+    {
+      "run": "BL-06",
+      "model": "BiLSTM",
+      "condition": "shuffled",
+      "test_turns": 19991,
+      "accuracy": 0.973388024611075,
+      "balanced_accuracy": 0.9777160515464609,
+      "macro_f1": 0.8839871158997424,
+      "reconstruction_f1": 0.7821457821457821,
+      "roc_auc": 0.9911820905972953
+    },
+    {
+      "run": "DB-04",
+      "model": "DeBERTa-v3-base",
+      "condition": "current",
+      "test_turns": 19991,
+      "accuracy": 0.9513781201540693,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.4875416559856447,
+      "reconstruction_f1": 0.0,
+      "roc_auc": 0.8909406869933186
+    },
+    {
+      "run": "DB-05",
+      "model": "DeBERTa-v3-base",
+      "condition": "genuine",
+      "test_turns": 19991,
+      "accuracy": 0.990145565504477,
+      "balanced_accuracy": 0.9591886616740418,
+      "macro_f1": 0.9480335740765555,
+      "reconstruction_f1": 0.9012531328320802,
+      "roc_auc": 0.9978532134964884
+    },
+    {
+      "run": "DB-06",
+      "model": "DeBERTa-v3-base",
+      "condition": "shuffled",
+      "test_turns": 19991,
+      "accuracy": 0.9735380921414637,
+      "balanced_accuracy": 0.8904225512412647,
+      "macro_f1": 0.8659189376769933,
+      "reconstruction_f1": 0.7457952907256127,
+      "roc_auc": 0.987892711576922
+    },
+    {
+      "run": "LLM-01",
+      "model": "Qwen3-8B",
+      "condition": "current",
+      "test_turns": 2000,
+      "accuracy": 0.9515,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.4875736612861901,
+      "reconstruction_f1": 0.0,
+      "roc_auc": 0.6176926285680233
+    },
+    {
+      "run": "LLM-02",
+      "model": "Qwen3-8B",
+      "condition": "genuine",
+      "test_turns": 2000,
+      "accuracy": 0.942,
+      "balanced_accuracy": 0.5341430513947051,
+      "macro_f1": 0.5456112312368775,
+      "reconstruction_f1": 0.12121212121212122,
+      "roc_auc": 0.7582384839997616
+    },
+    {
+      "run": "LLM-03",
+      "model": "Qwen3-8B",
+      "condition": "shuffled",
+      "test_turns": 2000,
+      "accuracy": 0.9435,
+      "balanced_accuracy": 0.5251474882307372,
+      "macro_f1": 0.5334193548387097,
+      "reconstruction_f1": 0.096,
+      "roc_auc": 0.7630680802422654
+    }
+  ],
+  "matched_subset": {
+    "turns": 2000,
+    "positive": 97,
+    "conversations": 1368,
+    "comparison": [
+      {
+        "model": "BiLSTM",
+        "metric": "reconstruction_f1",
+        "test_turns": 2000,
+        "current": 0.0,
+        "genuine": 0.8663594470046083,
+        "shuffled": 0.75
+      },
+      {
+        "model": "BiLSTM",
+        "metric": "balanced_accuracy",
+        "test_turns": 2000,
+        "current": 0.5,
+        "genuine": 0.9777047635041796,
+        "shuffled": 0.9782925494742432
+      },
+      {
+        "model": "BiLSTM",
+        "metric": "roc_auc",
+        "test_turns": 2000,
+        "current": 0.8906555574215428,
+        "genuine": 0.9980118207279878,
+        "shuffled": 0.9901295296087025
+      },
+      {
+        "model": "DeBERTa-v3-base",
+        "metric": "reconstruction_f1",
+        "test_turns": 2000,
+        "current": 0.0,
+        "genuine": 0.8725490196078431,
+        "shuffled": 0.7177033492822966
+      },
+      {
+        "model": "DeBERTa-v3-base",
+        "metric": "balanced_accuracy",
+        "test_turns": 2000,
+        "current": 0.5,
+        "genuine": 0.954033511926367,
+        "shuffled": 0.876876445763878
+      },
+      {
+        "model": "DeBERTa-v3-base",
+        "metric": "roc_auc",
+        "test_turns": 2000,
+        "current": 0.8807282045170132,
+        "genuine": 0.9977680385284224,
+        "shuffled": 0.9849884338889762
+      },
+      {
+        "model": "Qwen3-8B",
+        "metric": "reconstruction_f1",
+        "test_turns": 2000,
+        "current": 0.0,
+        "genuine": 0.12121212121212122,
+        "shuffled": 0.096
+      },
+      {
+        "model": "Qwen3-8B",
+        "metric": "balanced_accuracy",
+        "test_turns": 2000,
+        "current": 0.5,
+        "genuine": 0.5341430513947051,
+        "shuffled": 0.5251474882307372
+      },
+      {
+        "model": "Qwen3-8B",
+        "metric": "roc_auc",
+        "test_turns": 2000,
+        "current": 0.6176926285680233,
+        "genuine": 0.7582384839997616,
+        "shuffled": 0.7630680802422654
+      }
+    ]
+  }
+}

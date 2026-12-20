@@ -1,0 +1,18 @@
+{
+  "title": "HESD: Hybrid Enterprise Shadow AI Dataset",
+  "id": "zeshanqureshi/hesd-hybrid-enterprise-shadow-ai-dataset",
+  "licenses": [
+    {
+      "name": "other"
+    }
+  ],
+  "keywords": [
+    "cybersecurity",
+    "artificial intelligence",
+    "nlp",
+    "llm",
+    "enterprise"
+  ],
+  "subtitle": "Synthetic multi-turn benchmark for progressive semantic data exfiltration in Shadow AI environments",
+  "description": "25,000 synthetic enterprise conversations and 199,409 turns with frozen leakage-controlled splits, hard negatives, exposure provenance, and five security classes."
+}

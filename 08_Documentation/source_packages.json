@@ -1,0 +1,57 @@
+[
+  {
+    "file": "HESD(1).zip",
+    "size_bytes": 5212450,
+    "sha256": "e94f83a75621040f269987a53a8d425a56024871e89a4fe24ed387c17994fd47"
+  },
+  {
+    "file": "HESD_BiLSTM_Colab.ipynb",
+    "size_bytes": 10068,
+    "sha256": "7af371b1260347601f9e345633b705509b9c1516eb114a3c98f32f60854eb878"
+  },
+  {
+    "file": "HESD_BiLSTM_Results.zip",
+    "size_bytes": 60266575,
+    "sha256": "9f0b03c7c9a0745e7337c15026dc9b23270fba41875dcdfe08ad2f07ad167a1e"
+  },
+  {
+    "file": "HESD_Classical_Reproduction.zip",
+    "size_bytes": 72460,
+    "sha256": "e8c55bcd099bd0fc916b849b2240d56c11181da9dfba554d4b39675d95dcb442"
+  },
+  {
+    "file": "HESD_Corrected_Release_Candidate V2(1).zip",
+    "size_bytes": 5347620,
+    "sha256": "a00b4878c74e305ba411cee7f0962e57116b28236117e663d730f818f9b19578"
+  },
+  {
+    "file": "HESD_DeBERTa_Colab(1).ipynb",
+    "size_bytes": 11374,
+    "sha256": "783d62993ece07eeb99e4077a683e7cbf0abb7760f87fde88b55dcf3a99cbca7"
+  },
+  {
+    "file": "HESD_DeBERTa_Short_Results.zip",
+    "size_bytes": 462797,
+    "sha256": "7878e7f9df9f68119c454e1a164976eb901849819d01a5b6d3ad33656aad3ee4"
+  },
+  {
+    "file": "HESD_Fresh_Full_Validation_Results.zip",
+    "size_bytes": 636923,
+    "sha256": "3634cecdd0360734cf195d14239338d8319b86771951ce61573f1398ac9db563"
+  },
+  {
+    "file": "HESD_History_Reproduction.zip",
+    "size_bytes": 363448,
+    "sha256": "52f566c5800c45f4de7e034e4e0e026251beadb876d7222a0e9a5e654a7b3f43"
+  },
+  {
+    "file": "HESD_Qwen3_LLM_Results.zip",
+    "size_bytes": 83655,
+    "sha256": "9bc1ee9461e0ba691bd513f30e74bad3d3272d36e46451c15d9e82c1a20a9f80"
+  },
+  {
+    "file": "HESD_Reverse_Engineered_Generation_Project.zip",
+    "size_bytes": 15671848,
+    "sha256": "85ca348dfa1a797021b925bb0ddb1d7e3904daa6afa39ce56da2e4490ed1a80f"
+  }
+]

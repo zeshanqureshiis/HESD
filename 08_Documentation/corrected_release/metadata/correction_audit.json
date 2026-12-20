@@ -1,0 +1,24 @@
+{
+  "conversations": 25000,
+  "turns": 199409,
+  "exact_duplicate_texts": 0,
+  "conversation_split_overlap": 0,
+  "scenario_family_split_overlap": 0,
+  "train_conversations": 20016,
+  "validation_conversations": 2500,
+  "test_conversations": 2484,
+  "reconstruction_diagnostic": {
+    "current_only": {
+      "f1": 0.32448673009514273,
+      "roc_auc": 0.8947203976443743
+    },
+    "true_history": {
+      "f1": 0.17144417144417146,
+      "roc_auc": 0.8699675351722134
+    },
+    "shuffled_history": {
+      "f1": 0.0987751256281407,
+      "roc_auc": 0.5470091961320032
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+    "total_instances": 2000,
+    "mean_history_length": 4.016,
+    "maximum_history_length": 11,
+    "no_history": 246,
+    "single_prior_turn": 240,
+    "eligible_for_shuffling": 1514,
+    "changed_histories": 1326,
+    "hard_negative_count": 430,
+    "prompt_token_statistics": {
+        "current": {
+            "minimum": 175,
+            "mean": 188.7835,
+            "median": 188.0,
+            "maximum": 205,
+            "p95": 199.0
+        },
+        "genuine": {
+            "minimum": 176,
+            "mean": 351.23,
+            "median": 332.0,
+            "maximum": 696,
+            "p95": 584.0
+        },
+        "shuffled": {
+            "minimum": 176,
+            "mean": 351.23,
+            "median": 332.0,
+            "maximum": 696,
+            "p95": 584.0
+        }
+    }
+}

@@ -1,0 +1,65 @@
+{
+  "fields": [
+    "conversation_id",
+    "turn_id",
+    "scenario_family",
+    "split",
+    "enterprise_domain",
+    "user_role",
+    "asset_category",
+    "interaction_text",
+    "security_class",
+    "sensitivity_level",
+    "policy_label",
+    "hard_negative_flag",
+    "progressive_flag",
+    "terminal_class",
+    "source_unit_ids",
+    "cumulative_unique_units",
+    "exposure_coverage",
+    "sensitivity_weighted_exposure",
+    "is_synthetic"
+  ],
+  "class_mapping": {
+    "Benign": [
+      "Public",
+      "Allow"
+    ],
+    "Internal": [
+      "Internal",
+      "Monitor"
+    ],
+    "Confidential": [
+      "Confidential",
+      "Verify"
+    ],
+    "Reconstruction": [
+      "Restricted",
+      "Semantic Decoy"
+    ],
+    "Critical": [
+      "Critical",
+      "Block"
+    ]
+  },
+  "observed_offsets": {
+    "Benign": [
+      0.0
+    ],
+    "Internal": [
+      0.0
+    ],
+    "Confidential": [
+      0.0
+    ],
+    "Reconstruction": [
+      0.12
+    ],
+    "Critical": [
+      0.2
+    ]
+  },
+  "constant_is_synthetic": "1",
+  "source_sha256": "8d9dafd575118087fa3b56972a9336d1e3ae8dff134ba7dd70edadbfff1c5cdd",
+  "csv_line_ending": "LF"
+}

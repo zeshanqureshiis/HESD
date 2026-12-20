@@ -1,0 +1,23 @@
+metric,value,status
+Conversations,25000.0,Measured
+Interaction turns,199409.0,Measured
+Train conversations,20016.0,Measured
+Validation conversations,2500.0,Measured
+Test conversations,2484.0,Measured
+Hard-negative turns,39452.0,Measured
+Progressive conversations,9638.0,Measured
+Scenario families,180.0,Measured
+Duplicate conversation-turn keys,0.0,Pass
+Exact duplicate interaction texts,0.0,Pass
+Conversation split overlap,0.0,Pass
+Scenario-family split overlap,0.0,Pass
+Turn-order violations,0.0,Pass
+Exposure monotonicity violations,0.0,Pass
+Mandatory-field missing values,0.0,Pass
+Reconstruction F1 — current turn only,0.324,Measured
+Reconstruction F1 — genuine history,0.672,Measured
+Reconstruction F1 — shuffled history,0.173,Measured
+Context gain (history - current),0.348,Measured
+Hard-negative FPR — current turn only,1.0,Measured
+Hard-negative FPR — genuine history,0.22,Measured
+Hard-negative FPR — shuffled history,0.574,Measured

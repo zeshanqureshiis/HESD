@@ -1,0 +1,58 @@
+[
+  {
+    "model": "Classical",
+    "condition": "majority",
+    "test_turns": 19991,
+    "accuracy": 0.483917762993347,
+    "macro_f1": 0.13044328333052418,
+    "balanced_accuracy": 0.2
+  },
+  {
+    "model": "Classical",
+    "condition": "metadata",
+    "test_turns": 19991,
+    "accuracy": 0.4595067780501226,
+    "macro_f1": 0.16702862065736235,
+    "balanced_accuracy": 0.20709162969932554
+  },
+  {
+    "model": "Classical",
+    "condition": "lexical",
+    "test_turns": 19991,
+    "accuracy": 0.9513781201540693,
+    "macro_f1": 0.7904330708661418,
+    "balanced_accuracy": 0.8
+  },
+  {
+    "model": "Classical",
+    "condition": "sanitized",
+    "test_turns": 19991,
+    "accuracy": 0.9513781201540693,
+    "macro_f1": 0.7904330708661418,
+    "balanced_accuracy": 0.8
+  },
+  {
+    "model": "History",
+    "condition": "current",
+    "test_turns": 19991,
+    "f1": 0.31612223393045313,
+    "auc": 0.8451329372382004,
+    "hard_fpr": 0.7469730664689894
+  },
+  {
+    "model": "History",
+    "condition": "genuine",
+    "test_turns": 19991,
+    "f1": 0.5572232645403377,
+    "auc": 0.9546187514023771,
+    "hard_fpr": 0.12923152952804545
+  },
+  {
+    "model": "History",
+    "condition": "reassigned",
+    "test_turns": 19991,
+    "f1": 0.31612223393045313,
+    "auc": 0.8445939483951179,
+    "hard_fpr": 0.7469730664689894
+  }
+]

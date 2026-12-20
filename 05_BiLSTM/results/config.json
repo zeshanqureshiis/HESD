@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "maxlen": 256,
+  "batch": 128,
+  "epochs": 10,
+  "patience": 3,
+  "embedding": 128,
+  "hidden_per_direction": 64,
+  "dropout": 0.3,
+  "lr": 0.001,
+  "vocab_cap": 20000,
+  "history_disruption": "within-prefix order permutation",
+  "dataset_sha256": "8d9dafd575118087fa3b56972a9336d1e3ae8dff134ba7dd70edadbfff1c5cdd",
+  "torch": "2.14.1+cu130",
+  "sklearn": "1.6.1",
+  "python": "3.13.18",
+  "gpu": "Tesla T4"
+}

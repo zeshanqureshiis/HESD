@@ -1,0 +1,31 @@
+{
+  "run": "DB-04",
+  "condition": "current",
+  "task": "binary",
+  "training_turns": 31684,
+  "validation_turns": 19873,
+  "test_turns": 19991,
+  "accuracy": 0.9513781201540693,
+  "balanced_accuracy": 0.5,
+  "macro_f1": 0.4875416559856447,
+  "precision": 0.0,
+  "recall": 0.0,
+  "reconstruction_f1": 0.0,
+  "roc_auc": 0.8909406869933186,
+  "confusion_matrix": [
+    [
+      19019,
+      0
+    ],
+    [
+      972,
+      0
+    ]
+  ],
+  "threshold": 0.5,
+  "epochs_completed": 2.0,
+  "trainer_gpu_count": 2,
+  "runtime_minutes": 23.09,
+  "hard_negative_count": 4047,
+  "hard_negative_fpr": 0.0
+}

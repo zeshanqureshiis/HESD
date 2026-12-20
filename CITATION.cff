@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Please cite the associated research manuscript and authorized HESD dataset release when using this repository."
+title: "HESD: Hybrid Enterprise Shadow AI Dataset — Research Code and Reproducibility Artifacts"
+type: software
+authors:
+  - family-names: Qureshi
+    given-names: Zeshan
+abstract: "Research artifacts for a synthetic benchmark of progressive semantic data exfiltration detection in Shadow AI environments."
+keywords:
+  - Shadow AI
+  - semantic data exfiltration
+  - multi-turn conversations
+  - benchmark dataset
+  - enterprise AI security
+preferred-citation:
+  type: article
+  title: "HESD: Design, Construction, and Validation of a Benchmark Dataset for Progressive Semantic Data Exfiltration Detection in Shadow AI Environments"
+  authors:
+    - family-names: Qureshi
+      given-names: Zeshan
+    - family-names: Sardaraz
+      given-names: Muhammad
+    - family-names: Tahir
+      given-names: Muhammad
+    - family-names: Elmannai
+      given-names: Hela
+  year: 2026
+  notes: "Manuscript authors verified from the supplied manuscript; journal and DOI to be added after confirmation."
+references:
+  - type: dataset
+    title: "HESD: Hybrid Enterprise Shadow AI Dataset"
+    authors:
+      - family-names: Qureshi
+        given-names: Zeshan
+    doi: "10.5281/zenodo.25244395"
+    url: "https://doi.org/10.5281/zenodo.25244395"

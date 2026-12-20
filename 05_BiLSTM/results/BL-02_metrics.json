@@ -1,0 +1,17 @@
+{
+  "run": "BL-02",
+  "condition": "genuine",
+  "task": "five_class",
+  "accuracy": 0.9893952278525336,
+  "macro_f1": 0.9771135600224102,
+  "balanced_accuracy": 0.9858074887420442,
+  "reconstruction_precision": 0.852504638218924,
+  "reconstruction_recall": 0.9454732510288066,
+  "reconstruction_f1": 0.8965853658536586,
+  "roc_auc": 0.9977194670177126,
+  "hard_negative_fpr": 0.039288361749444035,
+  "hard_negative_n": 4047,
+  "best_epoch": 4,
+  "validation_f1": 0.9792913042695336,
+  "seconds": 259.37109637260437
+}

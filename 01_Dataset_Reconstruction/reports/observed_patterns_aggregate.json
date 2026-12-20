@@ -1,0 +1,14 @@
+{
+  "turns": 199409,
+  "conversations": 25000,
+  "classes": {
+    "Benign": 93808,
+    "Internal": 44636,
+    "Confidential": 48085,
+    "Reconstruction": 9638,
+    "Critical": 3242
+  },
+  "reconstruction_zero_recorded_units": 353,
+  "reconstruction_no_prior_source_ids": 353,
+  "cumulative_count_mismatches_vs_union_of_source_ids": 0
+}

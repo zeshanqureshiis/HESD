@@ -1,0 +1,101 @@
+{
+  "significance": {
+    "current_vs_true_history_mcnemar": {
+      "a_wrong_b_right": 3158,
+      "a_right_b_wrong": 30,
+      "statistic": 3067.167189460477,
+      "p_value": 0.0
+    },
+    "shuffled_vs_true_history_mcnemar": {
+      "a_wrong_b_right": 3065,
+      "a_right_b_wrong": 574,
+      "statistic": 1703.7922506183018,
+      "p_value": 0.0
+    }
+  },
+  "bootstrap": {
+    "current_f1_95ci": [
+      0.30711064476635125,
+      0.3403959346237249
+    ],
+    "true_history_f1_95ci": [
+      0.6531953699297096,
+      0.6901153517031825
+    ],
+    "shuffled_history_f1_95ci": [
+      0.15870464422267566,
+      0.18620138268936373
+    ],
+    "history_minus_current_f1_diff": 0.34755142336216677,
+    "history_minus_current_95ci": [
+      0.3311330042405777,
+      0.3637238148153096
+    ]
+  },
+  "hard_negative": {
+    "n": 4047,
+    "reconstruction_labels_inside_hard_negative_subset": 0,
+    "current_turn_false_positive_rate": 1.0,
+    "true_history_false_positive_rate": 0.21966889053619965,
+    "shuffled_history_false_positive_rate": 0.5742525327403014
+  },
+  "class_specific_current_lexical": {
+    "Benign": {
+      "precision": 0.9086981025737366,
+      "recall": 1.0,
+      "f1": 0.9521653543307088,
+      "support": 9674
+    },
+    "Internal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 4232
+    },
+    "Confidential": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 4745
+    },
+    "Reconstruction": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 972
+    },
+    "Critical": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 368
+    }
+  },
+  "missingness": {
+    "mandatory_total_missing": 0,
+    "mandatory_by_field": {
+      "conversation_id": 0,
+      "turn_id": 0,
+      "scenario_family": 0,
+      "split": 0,
+      "enterprise_domain": 0,
+      "user_role": 0,
+      "asset_category": 0,
+      "interaction_text": 0,
+      "security_class": 0,
+      "sensitivity_level": 0,
+      "policy_label": 0,
+      "hard_negative_flag": 0,
+      "progressive_flag": 0,
+      "terminal_class": 0,
+      "cumulative_unique_units": 0,
+      "exposure_coverage": 0,
+      "sensitivity_weighted_exposure": 0,
+      "is_synthetic": 0
+    },
+    "optional_missing": {
+      "source_unit_ids": 139150
+    }
+  },
+  "position_only_reconstruction_f1": 0.32999120492524187
+}
